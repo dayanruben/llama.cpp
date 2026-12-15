@@ -36,7 +36,7 @@ jobs:
   create_tag:
     if: github.repository_owner == 'ggml-org'
     name: Create and push git tag
-    runs-on: ubuntu-slim
+    runs-on: ubuntu-latest
     permissions:
       contents: write
     outputs:
